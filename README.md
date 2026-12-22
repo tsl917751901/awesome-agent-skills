@@ -110,6 +110,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 11.0k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 796 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| financial-statement-gate-lite | Single Skill | Zero-dependency Python Decimal validator for 19-field financial statement completeness (strict NULL vs. 0) and Balance Sheet identity checks. | Claude Code / Cursor / OpenClaw | — | [GitHub](https://github.com/tsl917751901/financial-statement-gate-lite) |
 
 ### Writing
 
